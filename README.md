@@ -17,7 +17,7 @@
 <p>Clone or download the repository</p>
 
 ```shell
-https://github.com/MAbdurahman/js-marquee-slider-draggable.git
+https://github.com/MAbdurahman/js-marquee-slider-button.git
 
 ```
 <p>Then, in the browser open the index.html file</p>
