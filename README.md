@@ -21,3 +21,7 @@ https://github.com/MAbdurahman/js-marquee-slider-button.git
 
 ```
 <p>Then, in the browser open the index.html file</p>
+
+### [Live preview](https://js-marquee-slider-button.vercel.app/)
+
+<img width="800" height="376" alt="js-marquee-slider-button" src="https://github.com/user-attachments/assets/691598f7-da30-4dc6-851b-19e51ed126e7" />
